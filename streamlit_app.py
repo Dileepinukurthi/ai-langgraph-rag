@@ -2,7 +2,7 @@ import streamlit as st
 from app.graph import app_graph
 from app.rag import ingest_pdf
 
-st.title("AI LangGraph RAG Demo")
+st.title("AI Weather Forecast")
 
 if st.button("Ingest PDF"):
     ingest_pdf("data/sample.pdf")
