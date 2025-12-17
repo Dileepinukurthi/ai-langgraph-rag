@@ -1,0 +1,10 @@
+langchain
+langgraph
+langsmith
+openai
+qdrant-client
+pypdf
+python-dotenv
+streamlit
+requests
+pytest
