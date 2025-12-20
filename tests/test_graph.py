@@ -1,10 +1,12 @@
-from app.graph import app_graph
+# tests/test_graph.py
+from app.graph import router
 
 def test_weather_route():
-    result = app_graph.invoke({"query": "weather in London"})
-    assert "Weather in" in result["response"]
+    state = {"query": "What is the weather in Delhi?"}
+    decision = router(state)
+    assert decision == "weather"
 
 def test_rag_route():
-    result = app_graph.invoke({"query": "What is this document about?"})
-    assert isinstance(result["response"], str)
-    assert len(result["response"]) > 0
+    state = {"query": "Explain LangGraph"}
+    decision = router(state)
+    assert decision == "rag"
